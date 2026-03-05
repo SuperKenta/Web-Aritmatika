@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kalkulator Barisan dan Deret Aritmatika interaktif dengan penjelasan rumus langkah demi langkah. Belajar matematika dengan mudah bersama MathPro.">
+    <meta name="keywords" content="kalkulator, barisan aritmatika, deret aritmatika, matematika, rumus">
+    <meta name="author" content="MathPro">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Kalkulator Barisan & Deret Aritmatika - MathPro">
+    <meta property="og:description" content="Pahami konsep matematika dengan mudah melalui kalkulator interaktif kami.">
+    
+    <title>Kalkulator Barisan & Deret Aritmatika | MathPro</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📐</text></svg>">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Preconnect to external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Font loading with display swap for performance -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <!-- Skip Navigation Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" role="banner">
+        <div class="container nav-container">
+            <a href="#home" class="logo" aria-label="MathPro - Beranda">
+                <span aria-hidden="true">📐</span> MathPro
+            </a>
+            <nav class="nav-menu" role="navigation" aria-label="Menu navigasi utama">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#calculator">Calculator</a></li>
+                    <li><a href="#footer">Contact</a></li>
+                </ul>
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="hamburger"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section (SATU SAJA) -->
+        <section id="home" class="hero" aria-labelledby="hero-title">
+            <!-- Floating orbs -->
+            <div class="floating-orb orb-left"></div>
+            <div class="floating-orb orb-right"></div>
+            
+            <!-- Decorative lines -->
+            <div class="decor-line line-1"></div>
+            <div class="decor-line line-2"></div>
+            
+            <!-- Floating decorative elements -->
+            <div class="floating-decor decor-1"></div>
+            <div class="floating-decor decor-2"></div>
+            <div class="floating-decor decor-3"></div>
+            
+            <!-- Curved lines -->
+            <div class="curved-line curved-line-1"></div>
+            <div class="curved-line curved-line-2"></div>
+            <div class="curved-line curved-line-3"></div>
+            
+            <!-- Transition particles -->
+            <div class="transition-particles">
+                <div class="particle particle-1"></div>
+                <div class="particle particle-2"></div>
+                <div class="particle particle-3"></div>
+                <div class="particle particle-4"></div>
+            </div>
+            
+            <!-- Glow overlay -->
+            <div class="glow-overlay"></div>
+            
+            <!-- Hero shapes -->
+            <div class="hero-shapes">
+                <div class="hero-shape hero-shape-1"></div>
+                <div class="hero-shape hero-shape-2"></div>
+                <div class="hero-shape hero-shape-3"></div>
+            </div>
+            
+            <div class="container hero-content">
+                <h1 id="hero-title">Belajar Barisan & Deret Aritmatika</h1>
+                <p>Pahami konsep matematika dengan mudah melalui kalkulator interaktif kami. Lengkap dengan penjelasan rumus langkah demi langkah!</p>
+                <a href="#calculator" class="btn btn-primary">Mulai Menghitung</a>
+            </div>
+        </section>
+
+        <!-- Section Transition -->
+        <div class="section-transition hero-to-calculator" aria-hidden="true"></div>
+
+        <!-- Calculator Selection Section (SATU SAJA) -->
+        <section id="calculator" class="calculator-section" aria-labelledby="calculator-selection-title">
+            <!-- Floating orbs -->
+            <div class="transition-orb orb-1"></div>
+            <div class="transition-orb orb-2"></div>
+            
+            <div class="container">
+                <h2 id="calculator-selection-title" class="section-title">Pilih Kalkulator</h2>
+                <p class="section-subtitle">Pilih jenis perhitungan yang ingin Anda lakukan</p>
+                
+                <div class="calculator-cards" role="group" aria-label="Pilih jenis kalkulator">
+                    <!-- Barisan Aritmatika Card -->
+                    <button type="button" class="calculator-card" onclick="showCalculator('barisan')" aria-pressed="false">
+                        <span class="card-icon" aria-hidden="true">📊</span>
+                        <h3>Barisan Aritmatika</h3>
+                        <p>Menghitung suku ke-n dari barisan aritmatika</p>
+                    </button>
+
+                    <!-- Deret Aritmatika Card -->
+                    <button type="button" class="calculator-card" onclick="showCalculator('deret')" aria-pressed="false">
+                        <span class="card-icon" aria-hidden="true">➕</span>
+                        <h3>Deret Aritmatika</h3>
+                        <p>Menghitung jumlah n suku pertama deret aritmatika</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Transition -->
+        <div class="section-transition calculator-to-forms" aria-hidden="true"></div>
+
+        <!-- Calculator Forms Section (SATU SAJA) -->
+        <section id="calculator-forms" class="forms-section" aria-labelledby="forms-section-title">
+            <div class="transition-orb orb-3"></div>
+            
+            <div class="container">
+                <!-- Barisan Aritmatika Form -->
+                <article id="barisan-form" class="calculator-form hidden" aria-labelledby="barisan-form-title">
+                    <h2 id="barisan-form-title" class="form-title">Kalkulator Barisan Aritmatika</h2>
+                    
+                    <div class="formula-box" role="complementary" aria-label="Rumus Barisan Aritmatika">
+                        <h3>📐 Rumus Barisan Aritmatika</h3>
+                        <p class="formula"><var>U<sub>n</sub></var> = <var>a</var> + (<var>n</var>-1) × <var>b</var></p>
+                        <dl class="formula-desc">
+                            <div>
+                                <dt><strong>U<sub>n</sub></strong></dt>
+                                <dd>= Suku ke-n yang dicari</dd>
+                            </div>
+                            <div>
+                                <dt><strong>a</strong></dt>
+                                <dd>= Suku pertama</dd>
+                            </div>
+                            <div>
+                                <dt><strong>b</strong></dt>
+                                <dd>= Beda (selisih antar suku)</dd>
+                            </div>
+                            <div>
+                                <dt><strong>n</strong></dt>
+                                <dd>= Nomor suku yang ingin dicari</dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                    <form id="barisan-calculator-form" onsubmit="calculateBarisan(event)" aria-label="Form Barisan Aritmatika">
+                        <div class="form-group">
+                            <label for="barisan-a">Suku Pertama (a):</label>
+                            <input 
+                                type="number" 
+                                id="barisan-a" 
+                                placeholder="Masukkan suku pertama"
+                                autocomplete="off"
+                                step="any"
+                                required
+                                aria-required="true"
+                                aria-describedby="barisan-a-help"
+                            >
+                            <span id="barisan-a-help" class="input-help">Contoh: 3</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="barisan-b">Beda (b):</label>
+                            <input 
+                                type="number" 
+                                id="barisan-b" 
+                                placeholder="Masukkan beda"
+                                autocomplete="off"
+                                step="any"
+                                required
+                                aria-required="true"
+                                aria-describedby="barisan-b-help"
+                            >
+                            <span id="barisan-b-help" class="input-help">Contoh: 2</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="barisan-n">Suku ke-n (n):</label>
+                            <input 
+                                type="number" 
+                                id="barisan-n" 
+                                placeholder="Masukkan nomor suku"
+                                min="1"
+                                step="1"
+                                required
+                                aria-required="true"
+                                aria-describedby="barisan-n-help"
+                            >
+                            <span id="barisan-n-help" class="input-help">Masukkan bilangan bulat positif</span>
+                        </div>
+                        
+                        <!-- Error message container -->
+                        <div id="barisan-error" class="error-message" role="alert" aria-live="polite"></div>
+                        
+                        <button type="submit" class="btn btn-primary">Hitung</button>
+                    </form>
+
+                    <div id="barisan-result" class="result-box hidden" role="status" aria-live="polite">
+                        <h3>📝 Hasil Perhitungan</h3>
+                        <div id="barisan-calculation" aria-label="Langkah-langkah perhitungan"></div>
+                        <p class="final-result">U<sub>n</sub> = <span id="barisan-answer"></span></p>
+                    </div>
+                </article>
+
+                <!-- Deret Aritmatika Form -->
+                <article id="deret-form" class="calculator-form hidden" aria-labelledby="deret-form-title">
+                    <h2 id="deret-form-title" class="form-title">Kalkulator Deret Aritmatika</h2>
+                    
+                    <div class="formula-box" role="complementary" aria-label="Rumus Deret Aritmatika">
+                        <h3>📐 Rumus Deret Aritmatika</h3>
+                        <p class="formula"><var>S<sub>n</sub></var> = <var>n</var>/2 × (2<var>a</var> + (<var>n</var>-1) × <var>b</var>)</p>
+                        <p class="formula alternative">atau</p>
+                        <p class="formula"><var>S<sub>n</sub></var> = <var>n</var>/2 × (<var>a</var> + <var>U<sub>n</sub></var>)</p>
+                        <dl class="formula-desc">
+                            <div>
+                                <dt><strong>S<sub>n</sub></strong></dt>
+                                <dd>= Jumlah n suku pertama</dd>
+                            </div>
+                            <div>
+                                <dt><strong>a</strong></dt>
+                                <dd>= Suku pertama</dd>
+                            </div>
+                            <div>
+                                <dt><strong>b</strong></dt>
+                                <dd>= Beda (selisih antar suku)</dd>
+                            </div>
+                            <div>
+                                <dt><strong>n</strong></dt>
+                                <dd>= Banyak suku yang dijumlahkan</dd>
+                            </div>
+                            <div>
+                                <dt><strong>U<sub>n</sub></strong></dt>
+                                <dd>= Suku ke-n</dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                    <form id="deret-calculator-form" onsubmit="calculateDeret(event)" aria-label="Form Deret Aritmatika">
+                        <div class="form-group">
+                            <label for="deret-a">Suku Pertama (a):</label>
+                            <input 
+                                type="number" 
+                                id="deret-a" 
+                                placeholder="Masukkan suku pertama"
+                                autocomplete="off"
+                                step="any"
+                                required
+                                aria-required="true"
+                                aria-describedby="deret-a-help"
+                            >
+                            <span id="deret-a-help" class="input-help">Contoh: 3</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="deret-b">Beda (b):</label>
+                            <input 
+                                type="number" 
+                                id="deret-b" 
+                                placeholder="Masukkan beda"
+                                autocomplete="off"
+                                step="any"
+                                required
+                                aria-required="true"
+                                aria-describedby="deret-b-help"
+                            >
+                            <span id="deret-b-help" class="input-help">Contoh: 2</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="deret-n">Banyak Suku (n):</label>
+                            <input 
+                                type="number" 
+                                id="deret-n" 
+                                placeholder="Masukkan banyak suku"
+                                min="1"
+                                step="1"
+                                required
+                                aria-required="true"
+                                aria-describedby="deret-n-help"
+                            >
+                            <span id="deret-n-help" class="input-help">Masukkan bilangan bulat positif</span>
+                        </div>
+                        
+                        <!-- Error message container -->
+                        <div id="deret-error" class="error-message" role="alert" aria-live="polite"></div>
+                        
+                        <button type="submit" class="btn btn-primary">Hitung</button>
+                    </form>
+
+                    <div id="deret-result" class="result-box hidden" role="status" aria-live="polite">
+                        <h3>📝 Hasil Perhitungan</h3>
+                        <div id="deret-calculation" aria-label="Langkah-langkah perhitungan"></div>
+                        <p class="final-result">S<sub>n</sub> = <span id="deret-answer"></span></p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer" role="contentinfo">
+        <div class="container footer-container">
+            <div class="footer-content">
+                <h3>MathPro</h3>
+                <p>Website pembelajaran matematika interaktif</p>
+            </div>
+            <nav class="footer-links" aria-label="Tautan media sosial">
+                <h3>Contact Usz</h3>
+                 <section id="library" class="library">
+                    <div class="sosials">
+                        <a href="https://www.instagram.com/super_kentaskie?igsh=MjNvaDVuMHp0aGQx"><i data-feather="instagram"></i></a>
+                        <a href="https://github.com/SuperKenta"><i data-feather="github"></i></a>
+                        <a href="mailto:vorsegtop@gmail.com"><i data-feather="mail"></i></a>
+                    </div>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MathPro. Rizky Priasetya.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+
+    <script>
+      feather.replace();
+    </script>
+
+</body>
+</html>
